@@ -17,10 +17,17 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
   const [theme, setTheme] = useState<"light" | "dark">("dark");
   const [soundEnabled, setSoundEnabled] = useState(true);
   const [unitSystem, setUnitSystem] = useState<"metric" | "imperial">("metric");
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
   useEffect(() => {
     const savedUnit = localStorage.getItem("unit_system") as "metric" | "imperial";
     if (savedUnit) setUnitSystem(savedUnit);
   }, []);
+
+  // Close mobile menu on page navigation
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [pathname]);
 
   const handleToggleUnit = () => {
     const next = unitSystem === "metric" ? "imperial" : "metric";
@@ -151,7 +158,7 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
         `circle(0px at ${x}px ${y}px)`,
         `circle(${endRadius}px at ${x}px ${y}px)`
       ];
-      
+
       document.documentElement.animate(
         {
           clipPath: theme === "dark" ? clipPath : clipPath.reverse()
@@ -166,12 +173,12 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
   };
 
   return (
-    <header className="fixed top-0 left-0 w-full p-gutter z-[106] pointer-events-none mix-blend-difference text-white">
-      <nav className="flex items-center justify-between w-full font-sans font-medium text-[1.2rem] md:text-[1.6rem] uppercase tracking-wide pointer-events-auto text-white">
+    <header className="fixed top-0 left-0 w-full p-gutter z-[106] pointer-events-none text-white">
+      <nav className="flex items-center justify-between w-full font-sans font-medium text-[1.2rem] xl:text-[1.6rem] uppercase tracking-wide pointer-events-auto text-white mix-blend-difference">
         {/* Left Side: Logo link, Time clock, Scroll progress */}
-        <div className="flex items-center gap-[4.3rem] md:gap-[5.7rem]">
-          <Link 
-            href="/" 
+        <div className="flex items-center gap-[4.3rem] xl:gap-[5.7rem]">
+          <Link
+            href="/"
             className="hover:opacity-50 transition-opacity font-bold font-sans"
             data-magnetic
             onMouseEnter={() => playPluck(850)}
@@ -179,8 +186,8 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
           >
             THIRD
           </Link>
-          
-          <div className="hidden md:block font-mono opacity-50">
+
+          <div className="hidden xl:block font-mono opacity-50">
             {nyTime} New York, NY
           </div>
 
@@ -189,15 +196,14 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
           </div>
         </div>
 
-        {/* Right Side: Links & Light/Dark Switcher */}
-        <div className="flex items-center gap-[2.5rem]">
+        {/* Right Side: Links & Light/Dark Switcher (desktop) */}
+        <div className="hidden xl:flex items-center gap-[2.5rem]">
           {/* Links */}
           <div className="flex items-center gap-[2.5rem]">
             <Link
               href="/"
-              className={`flex items-center gap-1 hover:opacity-100 transition-all ${
-                pathname === "/" ? "opacity-100" : "opacity-50"
-              }`}
+              className={`flex items-center gap-1 hover:opacity-100 transition-all ${pathname === "/" ? "opacity-100" : "opacity-50"
+                }`}
               data-magnetic
               onMouseEnter={() => playPluck(850)}
               onClick={() => playPluck(1050)}
@@ -208,13 +214,12 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
 
             <Link
               href="/products"
-              className={`flex items-center gap-1 hover:opacity-100 transition-all ${
-                pathname.startsWith("/products") && pathname !== "/products"
-                  ? "opacity-50"
-                  : pathname === "/products"
+              className={`flex items-center gap-1 hover:opacity-100 transition-all ${pathname.startsWith("/products") && pathname !== "/products"
+                ? "opacity-50"
+                : pathname === "/products"
                   ? "opacity-100"
                   : "opacity-50"
-              }`}
+                }`}
               data-magnetic
               onMouseEnter={() => playPluck(850)}
               onClick={() => playPluck(1050)}
@@ -225,9 +230,8 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
 
             <Link
               href="/planner"
-              className={`flex items-center gap-1 hover:opacity-100 transition-all ${
-                pathname === "/planner" ? "opacity-100" : "opacity-50"
-              }`}
+              className={`flex items-center gap-1 hover:opacity-100 transition-all ${pathname === "/planner" ? "opacity-100" : "opacity-50"
+                }`}
               data-magnetic
               onMouseEnter={() => playPluck(850)}
               onClick={() => playPluck(1050)}
@@ -241,9 +245,8 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
                 onToggleInfo();
                 playPluck(1050);
               }}
-              className={`flex items-center gap-1 cursor-pointer hover:opacity-100 transition-all uppercase border-none bg-transparent p-0 text-[1.2rem] md:text-[1.6rem] ${
-                isInfoOpen ? "opacity-100 font-bold" : "opacity-50"
-              }`}
+              className={`flex items-center gap-1 cursor-pointer hover:opacity-100 transition-all uppercase border-none bg-transparent p-0 text-[1.2rem] xl:text-[1.6rem] ${isInfoOpen ? "opacity-100 font-bold" : "opacity-50"
+                }`}
               data-magnetic
               onMouseEnter={() => playPluck(850)}
             >
@@ -255,19 +258,17 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
           {/* Unit System Switcher */}
           <button
             onClick={handleToggleUnit}
-            className="font-mono text-[1rem] md:text-[1.1rem] opacity-35 hover:opacity-100 transition-opacity cursor-pointer uppercase border-none bg-transparent p-0 select-none tracking-wider font-medium text-white"
+            className="font-mono text-[1rem] xl:text-[1.1rem] opacity-35 hover:opacity-100 transition-opacity cursor-pointer uppercase border-none bg-transparent p-0 select-none tracking-wider font-medium text-white"
             data-magnetic
             onMouseEnter={() => playPluck(850)}
           >
             [{unitSystem === "metric" ? "MTRC/KG" : "IMPR/LBS"}]
           </button>
 
-
-
           {/* Sound Toggle Toggle Button */}
           <button
             onClick={handleToggleSound}
-            className="font-mono text-[1rem] md:text-[1.1rem] opacity-35 hover:opacity-100 transition-opacity cursor-pointer uppercase border-none bg-transparent p-0 select-none tracking-wider font-medium text-white"
+            className="font-mono text-[1rem] xl:text-[1.1rem] opacity-35 hover:opacity-100 transition-opacity cursor-pointer uppercase border-none bg-transparent p-0 select-none tracking-wider font-medium text-white"
             data-magnetic
             onMouseEnter={() => playPluck(850)}
           >
@@ -289,7 +290,140 @@ export default function Navigation({ onToggleInfo, isInfoOpen }: NavigationProps
             <span className="absolute inset-0 rounded-full bg-white animate-pulse opacity-10"></span>
           </button>
         </div>
+
+        {/* Mobile: Theme Dot & Hamburger Trigger */}
+        <div className="flex xl:hidden items-center gap-6 z-[160] pointer-events-auto">
+          {/* Theme Toggle Dot (Mobile) */}
+          <button
+            onClick={(e) => {
+              toggleTheme(e);
+              playPluck(1200);
+            }}
+            className="relative w-[1rem] h-[1rem] rounded-full bg-white border-none cursor-pointer p-0 hover:scale-125 transition-transform"
+            aria-label="Toggle theme"
+            title="Toggle theme"
+            data-magnetic
+            onMouseEnter={() => playPluck(850)}
+          >
+            <span className="absolute inset-0 rounded-full bg-white animate-pulse opacity-10"></span>
+          </button>
+
+          {/* Hamburger button (Mobile) */}
+          <button
+            onClick={() => {
+              setMobileMenuOpen((s) => !s);
+              playPluck(1000);
+            }}
+            aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileMenuOpen}
+            className="relative w-7 h-4 flex flex-col justify-between items-center border-none bg-transparent p-0 cursor-pointer"
+            data-magnetic
+            onMouseEnter={() => playPluck(850)}
+          >
+            <span className={`block w-6 h-[2px] bg-white transition-transform duration-300 origin-center ${mobileMenuOpen ? "translate-y-[7px] rotate-45" : ""}`}></span>
+            <span className={`block w-6 h-[2px] bg-white transition-opacity duration-300 ${mobileMenuOpen ? "opacity-0" : ""}`}></span>
+            <span className={`block w-6 h-[2px] bg-white transition-transform duration-300 origin-center ${mobileMenuOpen ? "-translate-y-[7px] -rotate-45" : ""}`}></span>
+          </button>
+        </div>
       </nav>
+
+      {/* Mobile menu overlay */}
+      {mobileMenuOpen && (
+        <div 
+          role="dialog" 
+          aria-modal="true" 
+          className="fixed inset-0 z-[105] bg-black flex flex-col justify-between p-gutter pt-32 pointer-events-auto mix-blend-normal text-white overflow-y-auto"
+        >
+          {/* Top Divider */}
+          <div className="border-t border-white/10 w-full pt-8 flex-1 flex flex-col justify-between">
+            {/* Links Stack - Left-Aligned, Large Editorial Typography */}
+            <nav className="flex flex-col gap-6 items-start font-sans font-medium text-[2.2rem] uppercase tracking-wide">
+              <Link
+                href="/"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  playPluck(1050);
+                }}
+                className={`flex items-baseline gap-4 hover:opacity-100 transition-opacity ${
+                  pathname === "/" ? "opacity-100 font-bold" : "opacity-45"
+                }`}
+              >
+                <span className="font-mono text-[1.2rem] opacity-40">01</span>
+                <span>Home</span>
+              </Link>
+
+              <Link
+                href="/products"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  playPluck(1050);
+                }}
+                className={`flex items-baseline gap-4 hover:opacity-100 transition-opacity ${
+                  pathname.startsWith("/products") ? "opacity-100 font-bold" : "opacity-45"
+                }`}
+              >
+                <span className="font-mono text-[1.2rem] opacity-40">02</span>
+                <span>Index</span>
+              </Link>
+
+              <Link
+                href="/planner"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  playPluck(1050);
+                }}
+                className={`flex items-baseline gap-4 hover:opacity-100 transition-opacity ${
+                  pathname === "/planner" ? "opacity-100 font-bold" : "opacity-45"
+                }`}
+              >
+                <span className="font-mono text-[1.2rem] opacity-40">03</span>
+                <span>Planner</span>
+              </Link>
+
+              <button
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  onToggleInfo();
+                  playPluck(1050);
+                }}
+                className="flex items-baseline gap-4 border-none bg-transparent p-0 text-[2.2rem] uppercase font-sans font-medium text-left text-white opacity-45 hover:opacity-100 cursor-pointer"
+              >
+                <span className="font-mono text-[1.2rem] opacity-40">04</span>
+                <span>Information</span>
+              </button>
+            </nav>
+
+            {/* Bottom Controls / Info - Grid System */}
+            <div className="grid grid-cols-2 gap-4 border-t border-white/10 pt-8 mt-12 font-mono text-[1.1rem]">
+              <div className="flex flex-col gap-4 items-start">
+                <span className="text-[0.9rem] opacity-40 uppercase">(Preferences)</span>
+                <div className="flex flex-col gap-2">
+                  <button
+                    onClick={handleToggleUnit}
+                    className="opacity-70 hover:opacity-100 transition-opacity cursor-pointer uppercase border-none bg-transparent p-0 text-white text-left tracking-wider font-medium"
+                  >
+                    [{unitSystem === "metric" ? "MTRC/KG" : "IMPR/LBS"}]
+                  </button>
+
+                  <button
+                    onClick={handleToggleSound}
+                    className="opacity-70 hover:opacity-100 transition-opacity cursor-pointer uppercase border-none bg-transparent p-0 text-white text-left tracking-wider font-medium"
+                  >
+                    [{soundEnabled ? "Sound On" : "Sound Off"}]
+                  </button>
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-4 items-start justify-between">
+                <div className="flex flex-col gap-2">
+                  <span className="text-[0.9rem] opacity-40 uppercase">(Origin)</span>
+                  <span className="opacity-70">{nyTime} New York, NY</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </header>
   );
 }

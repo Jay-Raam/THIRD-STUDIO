@@ -8,7 +8,7 @@ import { playPluck } from "@/utils/haptics";
 
 interface ModelViewerPageProps {
   params: {
-    slug: string; // e.g. "007-lounge-chair.usdz"
+    slug: string; 
   };
 }
 

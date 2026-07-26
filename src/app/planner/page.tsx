@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import productsData from "@/data/products.json";
-import { playPluck } from "@/utils/haptics";
+import { playPluck, startGallerySound, stopGallerySound } from "@/utils/haptics";
 
 interface PlacedObject {
   id: string;
@@ -32,7 +32,6 @@ export default function SpatialPlanner() {
       { id: "init-2", slug: "monolith-lounge-chair-basalt", x: 380, y: 220, rotation: 90 },
     ]);
 
-    const { startGallerySound, stopGallerySound } = require("@/utils/haptics");
     startGallerySound();
 
     const handleUnitChange = () => {
