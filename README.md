@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ✦ THIRD STUDIO — Furniture & Collectible Design
 
-## Getting Started
+An ultra-premium, high-fidelity responsive digital catalog and design system built for **Third Studio** using **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, **Lenis**, and **Framer Motion**.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✦ Core Design Architecture & Aesthetics
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Geological Design System**: Sleek HSL-tailored monochrome theme with system dark/light mode persistence and toggles.
+- **Bespoke Typographic System**: Localized web fonts self-hosted for offline performance:
+  - _Neue Haas Grotesk Display Pro_ (Roman & Medium)
+  - _ABC Monument Grotesk Mono_ (Medium)
+- **Local Media Depot**: Over 120 high-resolution geological and artisan photographs self-hosted locally within the public folder.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## ✦ Key Interaction Features
 
-## Learn More
+### 1. Interactive WebGL 3D Viewer
 
-To learn more about Next.js, take a look at the following resources:
+- Real-time procedural stone carving simulator utilizing **Three.js** canvas overlays on dynamic details pages.
+- Real-time controls to adjust vertex noise displacement scale (representing rough vs. smooth carvings) and light angle sliders.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 2. Dynamic USDZ Interceptor Room
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+- Dynamic routes catching direct `.usdz` model requests in standard desktop browsers (e.g., `/assets/models/007-lounge-chair.usdz`).
+- Intercepts raw file downloads and converts them into a fullscreen **Interactive 3D WebGL Showroom** featuring object specifications, shader tuners, mobile iOS AR Quick Look trigger anchors, and offline USDZ download handles.
 
-## Deploy on Vercel
+### 3. Room Acoustics Echo Simulator
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Dynamic acoustic sweep reverb simulator built with native browser **Web Audio API** oscillators.
+- Automatically calculates and graphs echo absorption decay rates in seconds based on material selections (Lava Rock, Travertine, Walnut, White Oak).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+### 4. Interactive Spatial Room Planner
+
+- Custom grid canvas where users can drag, rotate, and place furniture blocks.
+- Real-time **2D Shadow Projector** rendering dynamic shadow offset ranges and blur values linked to light direction sliders.
+- Preset room layout templates for _Foyer_, _Dining_, and _Lounge_ arrangements.
+
+### 5. Localized Video Diaries
+
+- Three distinct HTML5 looping `<video>` streams (stone splitting, stone sculpting, cargo warehouse logistics) hosted locally inside hovered logbook cards on the homepage.
+- Styled with CRT scanlines, vignette framing, live timecode frames, and flashing recording status.
+
+### 6. Interactive Sound Haptics
+
+- Natively synthesized pluck and click sound feedback using browser audio oscillators (with a navigation-bar Sound On/Off controller).
+
+### 7. Custom Micro-Interactions
+
+- Contextual cursor tracking mouse coordinates (labels: `Explore`, `Close`, `Dbl-Click to Expand`).
+- Curtain page wipe animation on page navigation.
+- Persisted Swatches Sample Request forms with logging.
+- Global collector placement map coordinates plotter (Soho, Geneva, Minato).
+
+---
+
+## ✦ Installation & Setup
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Start the local development server:
+
+   ```bash
+   npm run dev
+   ```
+
+   Open `http://localhost:3000` (or the fallback port shown in console) to view.
+
+3. Compile the optimized production build:
+   ```bash
+   npm run build
+   ```
+
+---
+
+## ✦ Tech Stack
+
+- **Framework**: Next.js 14.2.5 (App Router, React 18)
+- **Engine**: Three.js (WebGL rendering)
+- **Audio API**: HTML5 Web Audio API
+- **Styling**: Tailwind CSS & CSS Custom Properties
+- **Motion**: Lenis (Smooth scroll) & Framer Motion
+
+With ❤️ from Third Studio & Jayasriraam.

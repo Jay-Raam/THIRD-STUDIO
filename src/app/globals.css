@@ -1,33 +1,221 @@
+@import "./fonts.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+  --gutter: 2.1rem;
+  --page-gutter: 1.5rem;
+  --section-spacing: 12rem;
+  --product-grid-header-padding: 6rem;
+  --next-item-height: 16.9rem;
 }
 
-@media (prefers-color-scheme: dark) {
+@media(min-width:967px) {
   :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
+    --page-gutter: 2.1rem;
+    --section-spacing: 26rem;
+    --product-grid-header-padding: 8.5rem;
+    --next-item-height: 41.5rem;
   }
+}
+
+html {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: auto;
+  min-height: 100%;
+  height: auto;
+  font-size: 10px; /* Crucial for rem sizing matching the original site's layout! */
+}
+
+html::-webkit-scrollbar {
+  display: none;
 }
 
 body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  --bg: #eceae5;
+  --bg-dark: #eceae5;
+  --index-text-view: #dddad1;
+  --fg: #28282a;
+  --image-bg: #dfd9d3;
+  --material-dropdown-bg: #373739;
+  
+  --bg-invert: #0e0e0e;
+  --bg-dark-invert: #161616;
+  --index-text-view-invert: #1d1c1b;
+  --fg-invert: #eceae5;
+  --image-bg-invert: #1d1c1b;
+  --material-dropdown-bg-invert: #dddad1;
+  
+  font-family: "Neue Haas Grotesk Display Pro", sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-size: 1.6rem;
+  height: auto;
+  color: var(--fg);
+  background-color: var(--bg);
+  transition: background-color 0.6s ease, color 0.6s ease;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* prefers-color-scheme overrides */
+@media(prefers-color-scheme: dark) {
+  body:not([data-theme=light]) {
+    --bg: #0e0e0e;
+    --bg-dark: #161616;
+    --index-text-view: #1d1c1b;
+    --fg: #eceae5;
+    --image-bg: #1d1c1b;
+    --material-dropdown-bg: #dddad1;
+    --bg-invert: #eceae5;
+    --bg-dark-invert: #eceae5;
+    --index-text-view-invert: #dddad1;
+    --fg-invert: #28282a;
+    --image-bg-invert: #dfd9d3;
+    --material-dropdown-bg-invert: #373739;
   }
+}
+
+body[data-theme=light] {
+  --bg: #eceae5;
+  --bg-dark: #eceae5;
+  --index-text-view: #dddad1;
+  --fg: #28282a;
+  --image-bg: #dfd9d3;
+  --material-dropdown-bg: #373739;
+  --bg-invert: #0e0e0e;
+  --bg-dark-invert: #161616;
+  --index-text-view-invert: #1d1c1b;
+  --fg-invert: #eceae5;
+  --image-bg-invert: #1d1c1b;
+  --material-dropdown-bg-invert: #dddad1;
+}
+
+body[data-theme=dark] {
+  --bg: #0e0e0e;
+  --bg-dark: #161616;
+  --index-text-view: #1d1c1b;
+  --fg: #eceae5;
+  --image-bg: #1d1c1b;
+  --material-dropdown-bg: #dddad1;
+  --bg-invert: #eceae5;
+  --bg-dark-invert: #eceae5;
+  --index-text-view-invert: #dddad1;
+  --fg-invert: #28282a;
+  --image-bg-invert: #dfd9d3;
+  --material-dropdown-bg-invert: #373739;
+}
+
+/* Custom transitions and properties matching design-wise */
+main {
+  z-index: 102;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Scroll container and custom smooth scroll features */
+.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Hide Swiper default scrollbar */
+.swiper-scrollbar {
+  display: none !important;
+}
+
+/* Infinite Marquee Animations */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes slide-up {
+  0% { transform: translateY(100%); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.animate-marquee {
+  animation: marquee 35s linear infinite;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Print Spec Sheet Stylesheet Overrides */
+@media print {
+  body, html {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+  
+  header,
+  nav,
+  .print\:hidden,
+  button,
+  .custom-cursor {
+    display: none !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+
+  main,
+  section {
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    background: none !important;
+  }
+
+  /* Hide all subsequent detail sections like other galleries to force a clean single page print catalog */
+  section:nth-of-type(n+2) {
+    display: none !important;
+  }
+
+  /* Keep hero columns laid out side-by-side in landscape / print if supported */
+  .grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 4rem !important;
+    page-break-inside: avoid;
+  }
+}
+
+/* Custom View Transition circular theme configurations */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
 }

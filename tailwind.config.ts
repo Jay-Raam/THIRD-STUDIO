@@ -8,10 +8,20 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "gradient-conic":
-          "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
+      fontFamily: {
+        sans: ["var(--font-neue-haas)", "Neue Haas Grotesk Display Pro", "sans-serif"],
+        mono: ["var(--font-monument-mono)", "ABC Monument Grotesk Mono", "monospace"],
+      },
+      colors: {
+        bg: "var(--bg)",
+        fg: "var(--fg)",
+        "bg-invert": "var(--bg-invert)",
+        "fg-invert": "var(--fg-invert)",
+        "index-text-view": "var(--index-text-view)",
+      },
+      spacing: {
+        gutter: "var(--gutter)",
+        "page-gutter": "var(--page-gutter)",
       },
     },
   },

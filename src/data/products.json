@@ -1,0 +1,693 @@
+{
+  "count": 19,
+  "products": [
+    {
+      "title": "Chair",
+      "slug": "001-chair",
+      "model": "M_001",
+      "description": "Carved from a single stone, the soft curves, and powerful stature of the M_001 Chair offer a grounded almost ritualistic presence. Its simple and subtly refined geometry beckon you to sit upon its throne like form. Suitable for indoor/outdoor use.",
+      "dimensions": "W65 D53.5 H58.5cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Chair",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "95kg",
+          "imageUrl": "/images/products/2c9e1ad39e545e2f2aca9bf9ffbc7db0faee35ff-2500x3300.png"
+        },
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "90kg",
+          "imageUrl": "/images/products/bec4935dd7932cdbd077e9da113705a627cedb1e-2500x3300.png"
+        },
+        {
+          "material": "Walnut",
+          "leadTime": "10-12 Weeks",
+          "weight": "40kg",
+          "imageUrl": "/images/products/e2a0aa2a28fdff9fae785ff48dc68eab1c2aa099-2500x3300.png"
+        },
+        {
+          "material": "White Oak",
+          "leadTime": "10-12 Weeks",
+          "weight": "46kg",
+          "imageUrl": "/images/products/1e019940b0a24a4df03b561d45138d8eb19f3f59-2500x3300.png"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/5a64d7efdfe397ebd72270eb6b991810ebe94738-3600x3600.jpg",
+        "/images/products/ba03fb4e625ee9622bfc0db4934cdb2151700737-2500x2500.jpg",
+        "/images/products/f8d44f5eb1dffa4f6561ededdd149c255deacab7-2500x2500.jpg",
+        "/images/products/f14538ac73268d4811e9b4a864818116accdbd06-2500x2500.jpg"
+      ],
+      "nextProductSlug": "007-lounge-chair",
+      "productionBlock": {
+        "title": "Production",
+        "smallImageUrl": "/images/products/9d935c8c5501be735aeab7a8c3763f032aa47941-1500x1800.png",
+        "largeImageUrl": "/images/products/5c0d2bcd7d31476da38dfa45caf2785365663dc4-2500x2900.png"
+      },
+      "standaloneBlock": {
+        "imageUrl": "/images/products/70095bc4ba8f0e295b766336b4750a67e85f08a9-2500x1400.png",
+        "mediaType": "image"
+      }
+    },
+    {
+      "title": "Side_Table",
+      "slug": "002-side-table",
+      "model": "M_002",
+      "description": "Carved with precision, the M_002 Side Table balances between architectural strength and sculptural form. Its strong geometric lines cradle a half-dome sphere which floats effortlessly within its base evoking a sense of quiet elegance.",
+      "dimensions": "W40 H45 D40cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Side_Table",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "52kg",
+          "imageUrl": "/images/products/98a9445c66fc7589c2711cc086410aa90fef30bc-2500x3300.jpg"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "54kg",
+          "imageUrl": "/images/products/c7ac9d21d9775dce24a0ba27d2baec8359edcfaa-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/f489ebfa007ff9fe1cd95f4dd26987444a632217-2500x2500.jpg",
+        "/images/products/63b0bc9e1b922f22748cd75c98bf6fc68f35b3bf-2500x2500.jpg",
+        "/images/products/12eec3d6e773dbc69c708b44662c9aee997787e9-2500x2500.jpg",
+        "/images/products/8bf77f6fe5f5c2141bcfb092df855e182cc671a4-2500x2500.png"
+      ],
+      "nextProductSlug": "007-lounge-chair",
+      "productionBlock": {
+        "title": "Production",
+        "smallImageUrl": "/images/products/860e526241f630b8f5a4200a4ace17e08aca282e-1500x1800.jpg",
+        "largeImageUrl": "/images/products/cef0cdc1306ff04d3d77cd4bd75eb3d0e737e2ac-2500x2900.jpg"
+      },
+      "standaloneBlock": null
+    },
+    {
+      "title": "Counter_Stool",
+      "slug": "003-counter-stool",
+      "model": "M_003",
+      "description": "Defined by its cylindrical form, the M_003 Counter Stool merges solid geometry with subtle detailing. The round top transitions seamlessly into a faceted base, with cutouts creating a dynamic contrast between the stool’s mass and its delicate lines. ",
+      "dimensions": "H65 D35cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Counter_Stool",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "38kg",
+          "imageUrl": "/images/products/06234de4a78673c8cd88a0e781dc5e4a7e94d9e8-2500x3300.jpg"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "40kg",
+          "imageUrl": "/images/products/7ef7fd61ab67677b5172a2acdf5097af41a92e05-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/c4980f7643373a58c3339ba684975744d6f4603b-2250x2250.jpg",
+        "/images/products/f1bd05ae75655d95ec8fed67dfd93b92efb2f760-2494x2500.jpg"
+      ],
+      "nextProductSlug": "002-side-table",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Lamp",
+      "slug": "004-lamp",
+      "model": "M_004",
+      "description": "Cut from a single stone, the prehistoric form of the M_004 Lamp blurs the line between tool and object. Its warm glow shines softly through its commanding form powered by a dimmable 2,700K led hidden elegantly within its base. ",
+      "dimensions": "W37 D20 H42cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Lamp",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "21.5kg",
+          "imageUrl": "/images/products/affb2cc222480fa6f7ab67606bb7dfb64f0a5fe5-2500x3300.jpg"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "22.5kg",
+          "imageUrl": "/images/products/204a1f94be4047f34905adc8df216a21975f06d2-2500x3300.jpg"
+        },
+        {
+          "material": "White Onyx",
+          "leadTime": "8-10 Weeks",
+          "weight": "21.5kg",
+          "imageUrl": "/images/products/665e322fe1db1f51de92b1913eeeba92e6879d2e-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/614983037700a961e29cb4c05a587a57f2ebb007-2500x2500.jpg",
+        "/images/products/204a1f94be4047f34905adc8df216a21975f06d2-2500x3300.jpg",
+        "/images/products/665e322fe1db1f51de92b1913eeeba92e6879d2e-2500x3300.jpg",
+        "/images/products/affb2cc222480fa6f7ab67606bb7dfb64f0a5fe5-2500x3300.jpg"
+      ],
+      "nextProductSlug": "003-counter-stool",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Bench",
+      "slug": "005-bench",
+      "model": "M_005",
+      "description": "Crafted from 3 precisely carved blocks, the curved figure of the M_005 Bench emphasizes the connection between its parts. Its soft curves playfully bend the structure, its engineering reflecting the architectural elegance of a simple bridge. Suitable for indoor / outdoor use. \nCustomization available upon request. ",
+      "dimensions": "L132 D40 H40cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Bench",
+      "imageOrientation": "wide",
+      "variants": [
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "110kg",
+          "imageUrl": "/images/products/a6979f987bced030066063e2dec514407b62d4fe-3000x2000.png"
+        },
+        {
+          "material": "Walnut",
+          "leadTime": "10-12 Weeks",
+          "weight": "70kg",
+          "imageUrl": "/images/products/bbcead483db655baaac5a2aedcf7dd8776ab6b50-3000x2000.png"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "115kg",
+          "imageUrl": "/images/products/bc2022d08aea66594f9a5109d5491b0baa76f402-3000x2000.jpg"
+        },
+        {
+          "material": "White Oak",
+          "leadTime": "10-12 Weeks",
+          "weight": "72kg",
+          "imageUrl": "/images/products/7c354738b5afb6f04090b34997de250d70049136-3000x2000.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/12ce389111f19550c14d461f80e1d75a19edfad9-2500x2500.jpg",
+        "/images/products/4ad8816b5b0d15c7d0ff4714d3898ec7c1ded21f-2500x2500.jpg",
+        "/images/products/a4681a860eea70fc0e18df1f24c9ec05bcde4f31-2500x2500.jpg",
+        "/images/products/d2e5371bc8c27d0c0cfda8d95b70f29859d7c3c9-2500x2500.jpg"
+      ],
+      "nextProductSlug": "013-dining-chair",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Console",
+      "slug": "006-console",
+      "model": "M_006",
+      "description": "Assembled from 5 vertical obelisks, the sophisticated inverse geometry of the M_006 Console appears to playfully tease gravity. Leveraging the engineering of a keystone the push and pull of its blocks play with your sense of depth and space. ",
+      "dimensions": "165x78x45cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Console",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "550kg",
+          "imageUrl": "/images/products/18c47d8dc093e2f133b3beaf3d752479392ba1f4-2500x3300.jpg"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "550kg",
+          "imageUrl": "/images/products/2437821448d4a89cd5cf2df61a23450da01cc73c-2500x3300.jpg"
+        },
+        {
+          "material": "White Oak",
+          "leadTime": "10-12 Weeks",
+          "weight": "185kg",
+          "imageUrl": "/images/products/55131df64530225cc4408c9451729638cc09363d-2500x3300.jpg"
+        },
+        {
+          "material": "Walnut",
+          "leadTime": "8-10 Weeks",
+          "weight": "180kg",
+          "imageUrl": "/images/products/30a6cec2d99fa77a8db70ea7e1fb0046525fdc40-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/3ea3c8d0f387523debc0087711ae5dda2e1ace85-2500x2500.jpg",
+        "/images/products/144681c1bffddb96d567461cd2abbca9de5bee61-2500x2500.jpg",
+        "/images/products/e14144f88f5ea45465ecc9aa7ca9ef4cbd2f4772-2500x2500.jpg"
+      ],
+      "nextProductSlug": "004-lamp",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Lounge_Chair",
+      "slug": "007-lounge-chair",
+      "model": "M_007",
+      "description": "\t\nCrafted from 4 interlocking volumes, the angled geometry and low profile of the M_007 Lounge Chair delicately emphasize the spacing between its joints. Its inviting sculptural form balances it’s powerful profile and beckons you to sit.",
+      "dimensions": "66x60x70cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Lounge_Chair",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Walnut",
+          "leadTime": "10-12 Weeks",
+          "weight": "52kg",
+          "imageUrl": "/images/products/f2b2fdf579c2f1d33b0fa762bf0f4320333fe2df-2500x3300.png"
+        },
+        {
+          "material": "White Oak",
+          "leadTime": "10-12 Weeks",
+          "weight": "55kg",
+          "imageUrl": "/images/products/6f1d8595132215932541c138cd18d7e1d437b81a-2500x3300.png"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "95kg",
+          "imageUrl": "/images/products/3985d2659ee4dddc6239f1b7d138d5f8947b4a12-2500x3300.png"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/dc4e555485212eae279c2b72f28a8c7fd37709c1-2500x2500.jpg",
+        "/images/products/335bf4e7288a81459a99e07b00421b97ac451857-2500x2500.jpg",
+        "/images/products/cbe3805e2b12a209b1aeced14b94c916d58bf397-2500x2500.jpg"
+      ],
+      "nextProductSlug": "005-bench",
+      "productionBlock": null,
+      "standaloneBlock": {
+        "imageUrl": "/images/products/bfca386f0f75af3890ab6de19442f4e5e36d11f2-2500x1400.jpg",
+        "mediaType": "image"
+      }
+    },
+    {
+      "title": "Console",
+      "slug": "008-console",
+      "model": "M_008",
+      "description": "Carved from a single stone, the rippled form of the M_008 Console playfully softens the space around it. Designed by Benni Allan for Third Studio its sculptural triple column geometry offers a versatile stage for curated objets d'art. ",
+      "dimensions": "W104 H81 D36cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Console",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "255kg",
+          "imageUrl": "/images/products/c0159092c568a60ee0d2e552c028151d653403e8-2500x3300.jpg"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "275kg",
+          "imageUrl": "/images/products/a98c4951f5925a12d910956bc9ae6647a87d690e-2500x3300.jpg"
+        },
+        {
+          "material": "White Oak",
+          "leadTime": "10-12 Weeks",
+          "weight": "140kg",
+          "imageUrl": "/images/products/35004289f98f8d6cc1ed574ad9d7d85cef79a69d-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/f5f38241e813fb070ac57f9e821d33bfb4f75515-2500x2500.jpg",
+        "/images/products/fcd09a3ee5be20a9ecf3c790d3dbbbcb04748bfc-2100x2100.jpg"
+      ],
+      "nextProductSlug": "007-lounge-chair",
+      "productionBlock": {
+        "title": "Production",
+        "smallImageUrl": "/images/products/5183387336e6c90b82d5c2e4571610b1cbe4bd17-1500x1800.jpg",
+        "largeImageUrl": "/images/products/4188ab757f485b8f9961cbfc60161dc6c2768ad1-2500x2900.jpg"
+      },
+      "standaloneBlock": null
+    },
+    {
+      "title": "Side_Table",
+      "slug": "009-side-table",
+      "model": "M_009",
+      "description": "Composed of three interlocking volumes, the M_009 Side Table plays with balance and symmetry in its architectural form. The stacked design creates a striking visual tension between mass and void, with the offset blocks appearing both grounded and in motion.",
+      "dimensions": "W45 D40 H45cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Side_Table",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "45kg",
+          "imageUrl": "/images/products/3efebb5ab6611981c47a1266009860c4a623362b-2500x3300.jpg"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "47kg",
+          "imageUrl": "/images/products/fd290f677fd0e3d1029dc4eeaf21dfa3e5f1d498-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/fd290f677fd0e3d1029dc4eeaf21dfa3e5f1d498-2500x2500.jpg",
+        "/images/products/3efebb5ab6611981c47a1266009860c4a623362b-2500x3300.jpg"
+      ],
+      "nextProductSlug": "008-console",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Dining_Table",
+      "slug": "010-dining-table",
+      "model": "M_010",
+      "description": "Spanning across 4 monumental pillars, and carved from a single block of stone, the M_010 Dining Table embodies architectural simplicity and raw material elegance. Its simple geometric form invites both communal gatherings and intimate conversations. Customization available upon request. Suitable for indoor / outdoor use.",
+      "dimensions": "L310 W100 H76cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Dining_Table",
+      "imageOrientation": "wide",
+      "variants": [
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "775kg",
+          "imageUrl": "/images/products/6df303b90684b303512085814a62a7c64d2c65c2-3000x2000.jpg"
+        },
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "775kg",
+          "imageUrl": "/images/products/b3186c14f12d90c9bfbab4a2e30665e6e7703612-3000x2000.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/a96b18ca0d67eae0d3312a97da38daa1f803a419-2500x2500.jpg",
+        "/images/products/b2240837d34d3e5dcb042602925fddff98165ba4-2500x2500.jpg",
+        "/images/products/a8d3d6cb2e72054ab6abd3fbb992b0550d2cce78-2500x2500.jpg",
+        "/images/products/7b61dd47ec0df250b88df42131e6f243c95cac8e-2500x2500.jpg"
+      ],
+      "nextProductSlug": "008-console",
+      "productionBlock": null,
+      "standaloneBlock": {
+        "imageUrl": "https://cdn.sanity.io/images/o1ngwo7b/production/8df95d4714dffaca5687238ca0f08149e6106265-2500x1400.png",
+        "mediaType": "video",
+        "videoUrlDesktop": "https://cdn.sanity.io/files/o1ngwo7b/production/d23224e01cd84f10befa6efc30563fcb1308bb09.mp4",
+        "videoUrlMobile": "https://cdn.sanity.io/files/o1ngwo7b/production/e0d6b9464fe75374e8353f41f95d6b4a861c9453.mp4"
+      }
+    },
+    {
+      "title": "Coffee_Table",
+      "slug": "012-coffee-table",
+      "model": "M_012",
+      "description": "With its low profile and soft curves, the M_012 Coffee Table’s serene, sculptural presence playfully contrasts its material and geometry. Carved from a single block of stone, it timeless brutalist design is an inviting stage in any space. Made to order. Customization available upon request. Suitable for indoor/ outdoor use.",
+      "dimensions": "L150 W100 H30cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Coffee_Table",
+      "imageOrientation": "wide",
+      "variants": [
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "260kg",
+          "imageUrl": "/images/products/53e1e3dacc19d00a8f60734a48a9f103a3a765ec-3000x2000.jpg"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "8-10 Weeks",
+          "weight": "275kg",
+          "imageUrl": "/images/products/682d8dc03f3f434ff45e6dfc877b7d4adb618368-3000x2000.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/22b29b4edb3b623d5d398c831119f47d2b02f907-2500x2500.jpg",
+        "/images/products/f1a10445c80f87624a3bbdbd09be799a4b2abe4d-2500x2501.jpg",
+        "/images/products/54991cdeb61fbf1bd45d1841f90a28a1ac47114d-2100x2800.jpg",
+        "/images/products/474f117eb41dc906f6280a9ac2aaacc07cc4642a-2400x1800.jpg"
+      ],
+      "nextProductSlug": "010-dining-table",
+      "productionBlock": {
+        "title": "Production",
+        "smallImageUrl": "/images/products/5ca17499cf2ff463699dc0d4757b2ae76fed21a6-1500x1800.jpg",
+        "largeImageUrl": "/images/products/2429ff690b19b4e4f7c95f67cbc8506b0601ff6e-2500x2900.jpg"
+      },
+      "standaloneBlock": {
+        "imageUrl": "/images/products/8e94ad32d65f98c6c971767a60950d214df9bcd4-2500x1400.jpg",
+        "mediaType": "image"
+      }
+    },
+    {
+      "title": "Dining_Chair",
+      "slug": "013-dining-chair",
+      "model": "M_013",
+      "description": "Sculpted with bold curvature, the M_013 Dining Chair merges soft volumes with a stark, intersecting silhouette. The striking form, defined by its low T-shaped backrest, is both solid and airy, using negative space to create a dynamic interplay of balance and support.",
+      "dimensions": "W56 D40 H71cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Dining_Chair",
+      "imageOrientation": "square",
+      "variants": [
+        {
+          "material": "White Oak",
+          "leadTime": "10-12 Weeks",
+          "weight": "28kg",
+          "imageUrl": "/images/products/d1de9dbd2f6a430aec9e3b52730ee647648536f8-2500x2500.jpg"
+        },
+        {
+          "material": "Walnut",
+          "leadTime": "10-12 Weeks",
+          "weight": "26kg",
+          "imageUrl": "/images/products/a0e50c9212c828b95547e4a4f13564f587ca80c9-2500x2500.png"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/7981d280cd1d96ef449b4196ef0b5f22ace03d91-2500x2500.jpg",
+        "/images/products/03980563822d479bdd756a694a2f8a05c65cdb21-2250x3000.jpg"
+      ],
+      "nextProductSlug": "001-chair",
+      "productionBlock": null,
+      "standaloneBlock": {
+        "imageUrl": "/images/products/70095bc4ba8f0e295b766336b4750a67e85f08a9-2500x1400.png",
+        "mediaType": "image"
+      }
+    },
+    {
+      "title": "Lamp",
+      "slug": "014-lamp",
+      "model": "M_014",
+      "description": "The M_014 Lamp timeless brutalist design is both sculptural and functional, its warm yellow glow flowing gently between its two circular caps. Precisely carved from a single stone and powered by a dimmable 2,700K LED hidden elegantly within its base. Additional finishes available upon request.",
+      "dimensions": "30x32cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Lamp",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Calacatta Viola",
+          "leadTime": "8-10 Weeks",
+          "weight": "24kg",
+          "imageUrl": "/images/products/a6e9d0847228261d86317306203679bdcd3fc7ab-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/3ea3c8d0f387523debc0087711ae5dda2e1ace85-2500x2500.jpg",
+        "/images/products/c6a81bde0b88d507fd748f3db60449fd7e7bdb5c-2500x2500.jpg",
+        "/images/products/6e41ef86a264fb4b960e8cd8ec5a6f0dbdf1ec78-2500x2500.jpg",
+        "/images/products/5c0748daa2e4ac41d966dd93458b326d3fd8e201-2800x2800.jpg"
+      ],
+      "nextProductSlug": "desk",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Tray",
+      "slug": "015-tray",
+      "model": "M_015",
+      "description": "Sculpted from a single block of stone, the M_015 Tray is a contemporary interpretation of a dough bowl featuring sharp edges and a sweeping cut that explores silhouettes and casted shadows. The low-profile makes it an unobtrusive centre piece for large dining table settings.",
+      "dimensions": "L70 W35 H8 cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Tray",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Travertine",
+          "leadTime": "7-8 weeks",
+          "weight": "25kg",
+          "imageUrl": "/images/products/8d6d37700ef9a904a2d87beefe34cda8d68ab3a9-2500x3300.jpg"
+        },
+        {
+          "material": "Lava Rock",
+          "leadTime": "7-8 weeks",
+          "weight": "25kg",
+          "imageUrl": "/images/products/188d2bf945524038764d7d679b00f0b7b4499ed5-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/e54f4a8f4b6370f738de8483c3873a9ba4991dfc-2500x2500.png",
+        "/images/products/606ace9d41ca15d78fd4d961fe3ca9d2e9ef51a6-2500x2500.jpg",
+        "/images/products/d71340f436df9a191c869b0ab9919fcd986f3ff7-3648x5472.jpg",
+        "/images/products/169ec084ceb7af9d75f7913c01d8632f69b7ed9b-3648x5472.jpg"
+      ],
+      "nextProductSlug": "014-lamp",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Desk",
+      "slug": "desk",
+      "model": "M_016",
+      "description": "Crafted from 3 precisely carved blocks, the curved figure of the M_016 Desk emphasizes the connection between its parts. It’s soft curves playfully bend the structure, it’s engineering reflecting the architectural elegance of a simple bridge.",
+      "dimensions": "W197 D76 H78cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Desk",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Lava Rock",
+          "leadTime": "8-10 Weeks",
+          "weight": "375kg",
+          "imageUrl": "/images/products/6694289a8193a58d20cf3856f4243c6e471eb1b0-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/a28ef4784b17a1aee166923655c5c587265349bf-2500x3300.jpg",
+        "/images/products/67e9555c4e7f579fea7b997188f67fc9717f5c6c-2500x2500.jpg",
+        "/images/products/04c52bf785cde315d1b64f7ce99fb1c77c2cdf84-2500x2500.jpg"
+      ],
+      "nextProductSlug": "010-dining-table",
+      "productionBlock": {
+        "title": "Production",
+        "smallImageUrl": "/images/products/d2fe150614aa8ebbf3f9d9f16bc1754f462932e3-1500x1800.jpg",
+        "largeImageUrl": "/images/products/5a913ca7fcfe7847c41baa51ae1c97619a65d75f-2500x2900.jpg"
+      },
+      "standaloneBlock": null
+    },
+    {
+      "title": "Console",
+      "slug": "m017-console",
+      "model": "M_017",
+      "description": "The M_017 Tuye Console embodies a delicate balance between monolithic solidity and lightness. With its earthy travertine outline, it seamlessly integrates into diverse design contexts serving as a versatile stage for curated objets d'art.",
+      "dimensions": "W166 H75 D30cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Console",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Travertine",
+          "leadTime": "9-12 Weeks",
+          "weight": "275kg",
+          "imageUrl": "/images/products/7d71db7b3a853fac4fb562b4767d3e1ffa247a41-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/4607a11e1458c07ed891f46d60061a722d0b4674-2500x2500.png",
+        "/images/products/dc89e7a6277104e909f1e83298b9d3705d67329f-2500x3300.png",
+        "/images/products/19e449431f31eb02ecb6d07a464546b1de33cd50-2500x2500.jpg",
+        "/images/products/5fcc0f9355f5899ebfab14749c3d709c72ce567a-1828x1828.jpg"
+      ],
+      "nextProductSlug": "m018-dining-table",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Dining_Table",
+      "slug": "m018-dining-table",
+      "model": "M_018",
+      "description": "With its timeless silhouette and grounded presence, the M_018 Tuye Dining Table anchors any space, inviting communal gatherings and intimate conversations alike. Carved from earthy travertine, it exudes elemental simplicity and restrained elegance.",
+      "dimensions": "L400 x H75 x D160cm",
+      "placeOfOrigin": "Mexico",
+      "id": "",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Travertine",
+          "leadTime": "12-14 Weeks",
+          "weight": "1150kg",
+          "imageUrl": "/images/products/bbad97210c3a936fa3989246b9ce856130acdbc9-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/d235c8748657edd804e00e208f420c0b4c72ffb9-2500x2500.jpg",
+        "/images/products/4fa4835c46636bc125477618d1f32c76ee99c861-2500x2500.jpg",
+        "/images/products/4cfa1fb1281d780c00b039cd76494b39efd6f08c-2500x2500.jpg",
+        "/images/products/dba1bd25af93da5e20265cb9527b6cbc0d1fe734-2500x2500.jpg"
+      ],
+      "nextProductSlug": "",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Desk",
+      "slug": "m019-desk",
+      "model": "M_019",
+      "description": "The M_019 Tuye Desk monolithic silhouette contemplates classical proportions with minimalist simplicity. The subtle entasis of the base lends an organic fluidity to the earthy travertine creating a serene workspace that inspires contemplation. Customization available on request.",
+      "dimensions": "L155 x H75 x D78cm",
+      "placeOfOrigin": "Mexico",
+      "id": "Desk",
+      "imageOrientation": "portrait",
+      "variants": [
+        {
+          "material": "Travertine",
+          "leadTime": "9-12 Weeks",
+          "weight": "475kg",
+          "imageUrl": "/images/products/6f65946523d116a59e89e339c4671d410f0d40f0-2500x3300.jpg"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/707453b5fcbe40d399dd2cef4409f3a01d5b96b4-2500x2500.png",
+        "/images/products/637b19a197059a125843270b21772aa1403fd66c-3000x3000.png",
+        "/images/products/164e8afb9068244fca439ca8c48ba6d5e5bc7d53-2500x2500.jpg"
+      ],
+      "nextProductSlug": "m017-console",
+      "productionBlock": null,
+      "standaloneBlock": null
+    },
+    {
+      "title": "Speakers",
+      "slug": "m025-speakers",
+      "model": "M_025",
+      "description": "Carved from solid stone, the M_025 Speakers merge sound and sculpture. The horn is formed directly within the mass, shaping sound through volume and negative space, with the driver hidden in an open-baffle configuration. Audio engineering by Melyn Labs. Limited Edition of 8 + 2 AP.",
+      "dimensions": "H125 W110 D30cm",
+      "placeOfOrigin": "Mexico",
+      "id": "",
+      "imageOrientation": "square",
+      "variants": [
+        {
+          "material": "Grey Camberi",
+          "leadTime": "12-16 Weeks",
+          "weight": "800kg",
+          "imageUrl": "/images/products/fe38b906f00396c3859156103afae5c7d55e28bc-2500x2500.jpg"
+        },
+        {
+          "material": "Cast Aluminum",
+          "leadTime": "12-16 Weeks",
+          "weight": "400kg",
+          "imageUrl": "/images/products/b3404dadf7709d20757a5da86e389b3f6bf7b1f2-2500x2500.png"
+        },
+        {
+          "material": "Lava Rock",
+          "leadTime": "12-16 Weeks",
+          "weight": "850kg",
+          "imageUrl": "/images/products/e13bd762814e55880dd54162d6154bcc4e285d2c-2500x2500.png"
+        },
+        {
+          "material": "Travertine",
+          "leadTime": "12-16 Weeks",
+          "weight": "800kg",
+          "imageUrl": "/images/products/996f28d22a3b5034922fa7c9b9cec93f0a6f0471-2500x2500.png"
+        }
+      ],
+      "lifestyleImages": [
+        "/images/products/2966a1e1358755fe77aa11cd09b9988cf98ce398-1536x1024.png",
+        "/images/products/fe38b906f00396c3859156103afae5c7d55e28bc-2500x2500.jpg",
+        "/images/products/e13bd762814e55880dd54162d6154bcc4e285d2c-2500x2500.png",
+        "/images/products/b3404dadf7709d20757a5da86e389b3f6bf7b1f2-2500x2500.png"
+      ],
+      "nextProductSlug": "001-chair",
+      "productionBlock": null,
+      "standaloneBlock": null
+    }
+  ]
+}
